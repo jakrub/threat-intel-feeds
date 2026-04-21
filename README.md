@@ -15,7 +15,7 @@ List of publicly accessiblethreat intel / vulnerability feeds that I think are g
 
 SANS Internet Storm Center
 
-| Name                          | Desc.                                             | URL                       | Feed URL  | 
-| --------                      | -------                                           | -------                   | -------   |
-| CIS Advisories                | Advisories feed from Centre for Internet Security | https://www.cisecurity.org/advisory | https://www.cisecurity.org/feed/advisories |
-| SANS Internet Storm Center    | Feed of SANS Blog posts from handlers             |  https://isc.sans.edu/    |   https://isc.sans.edu/rssfeed_full.xml |            
+| Name                                                                                      | Desc.                                                     | Feed URL  | 
+| --------                                                                                  | ----------------------------                              | -------   |
+| [CIS Advisories]( https://www.cisecurity.org/advisory)                                    | Advisories feed from Centre for Internet Security | | https://www.cisecurity.org/feed/advisories |
+| [SANS Internet Storm Center](https://isc.sans.edu/) | Feed of SANS Blog posts from handlers                |   https://isc.sans.edu/rssfeed_full.xml |            
