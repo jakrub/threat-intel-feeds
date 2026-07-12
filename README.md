@@ -32,6 +32,7 @@ List of publicly accessiblethreat intel / vulnerability feeds that I think are g
 | [Bleeping Computer](https://www.bleepingcomputer.com/)                |                                                               | https://www.bleepingcomputer.com/feed/ |
 | [DarkReading](https://www.darkreading.com/vulnerabilities-threats)    |                                                               | https://www.darkreading.com/rss.xml |
 | [InfosecMag](https://www.infosecurity-magazine.com)                   |                                                               | https://www.infosecurity-magazine.com/rss/news/ |
+| [TheRegister](https://theregister.com/)                               |                                                               | https://api.theregister.com/api/v1/article?orderBy=published&site_id=2&remapper=rss&query=tag:security|
 | [ZDNet](http://www.zdnet.com/topic/security)                          |                                                               | https://www.zdnet.com/topic/security/rss.xml |
 
 
