@@ -18,11 +18,22 @@ List of publicly accessiblethreat intel / vulnerability feeds that I think are g
 | --------                                                                                      | ----------------------------                              | -------   |
 | [CIS Advisories]( https://www.cisecurity.org/advisory)                                        | Advisories feed from Centre for Internet Security         | https://www.cisecurity.org/feed/advisories |
 | [SANS Internet Storm Center](https://isc.sans.edu/)                                           | Feed of SANS Blog posts from handlers                     | https://isc.sans.edu/rssfeed_full.xml |  
-| [Zeroday Initialitive -- published](https://www.zerodayinitiative.com/)                                     | Published vulnerabilities / threats by ZDI  | https://www.zerodayinitiative.com/rss/published/ |
-| [Zeroday Initialitive - upcoming](https://www.zerodayinitiative.com/)                                       | Upcoming vulnerabilities discovered by ZDI  | https://www.zerodayinitiative.com/rss/upcoming/ |
+| [Zeroday Initialitive -- published](https://www.zerodayinitiative.com/)                       | Published vulnerabilities / threats by ZDI  | https://www.zerodayinitiative.com/rss/published/ |
+| [Zeroday Initialitive - upcoming](https://www.zerodayinitiative.com/)                         | Upcoming vulnerabilities discovered by ZDI  | https://www.zerodayinitiative.com/rss/upcoming/ |
 
 
 ### Vendors
 
+### News
+
+| Name                                                                  | Desc.                                                         | Feed URL | 
+| --------                                                              | ----------------------------                                  |     ------- |   
+| [Hacker News](https://thehackernews.com/)                             |                                                               | https://feeds.feedburner.com/TheHackersNews|
+| [Bleeping Computer](https://www.bleepingcomputer.com/)                |                                                               | https://www.bleepingcomputer.com/feed/ |
+| [DarkReading](https://www.darkreading.com/vulnerabilities-threats)    |                                                               | https://www.darkreading.com/rss.xml |
+| [InfosecMag](https://www.infosecurity-magazine.com)                   |                                                               | https://www.infosecurity-magazine.com/rss/news/ |
+| [ZDNet](http://www.zdnet.com/topic/security)                          |                                                               | https://www.zdnet.com/topic/security/rss.xml |
+
 
 ### Blogs / Analysts
+
