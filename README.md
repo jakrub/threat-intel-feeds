@@ -51,4 +51,26 @@ List of publicly accessiblethreat intel / vulnerability feeds that I think are g
 
 
 ### Blogs / Analysts
-
+| Name                                                                                          | Desc.                                                     | Feed URL  |
+| --------                                                                                      | ----------------------------                              | -------   |
+| [Schneier on Security](https://www.schneier.com/)                                              | Bruce Schneier's analysis of security, cryptography, privacy, policy and emerging threats | https://www.schneier.com/feed/atom/ |
+| [Daniel Miessler](https://danielmiessler.com/)                                                 | Cybersecurity, AI, technology and security analysis by Daniel Miessler | https://danielmiessler.com/feed/ |
+| [Krebs on Security - Latest Warnings](https://krebsonsecurity.com/category/latest-warnings/)    | Security warnings and notable emerging threats highlighted by Brian Krebs | https://krebsonsecurity.com/category/latest-warnings/feed/ |
+| [Risky Business](https://risky.biz/)                                                           | Cybersecurity news, intelligence and expert analysis led by Patrick Gray and other security researchers | https://risky.biz/feeds/risky-business/ |
+| [DoublePulsar - Kevin Beaumont](https://doublepulsar.com/)                                     | Security research and incident analysis by Kevin Beaumont, often focused on active exploitation, ransomware and Microsoft ecosystem | https://doublepulsar.com/feed |
+| [The DFIR Report](https://thedfirreport.com/)                                                  | Detailed incident response case studies with attacker TTPs, timelines, commands and IOCs | https://thedfirreport.com/feed/ |
+| [Trail of Bits Blog](https://blog.trailofbits.com/)                                           | Deep technical security research covering vulnerabilities, exploitation, cryptography, fuzzing and application security | https://blog.trailofbits.com/feed/ |
+| [watchTowr Labs](https://labs.watchtowr.com/)                                                 | Vulnerability research focused on enterprise products, exploit chains and edge devices | https://labs.watchtowr.com/rss/ |
+| [VUSec](https://www.vusec.net/)                                                               | Academic and practical systems security research, including side channels, memory corruption and CPU vulnerabilities | https://www.vusec.net/feed/ |
+| [Orange Tsai](https://blog.orange.tw/)                                                        | Advanced web and application security research by Orange Tsai, especially RCE and enterprise software exploitation | https://blog.orange.tw/feeds/posts/default |
+| [MalwareTech](https://www.malwaretech.com/)                                                   | Technical articles by Marcus Hutchins covering malware, Windows internals, vulnerability research and threat intelligence | https://www.malwaretech.com/feed/ |
+| [Phil Venables - Risk and Cyber](https://www.philvenables.com/)                               | Security strategy, risk management and cybersecurity leadership analysis by Phil Venables | https://www.philvenables.com/blog-feed.xml |
+| [Ken Tindell](https://kentindell.github.io/)                                                  | Low-level systems and embedded security research with detailed technical analysis | https://kentindell.github.io/feed.xml |
+| [Bad Sector Labs](https://blog.badsectorlabs.com/)                                            | Independent technical security research covering malware, reverse engineering and offensive security | https://blog.badsectorlabs.com/feeds/all.atom.xml |
+| [Sansec](https://sansec.io/)                                                                  | Technical research focused on e-commerce attacks, Magecart, web skimmers and supply-chain compromises | https://sansec.io/atom.xml |
+| [GreyNoise Blog](https://www.greynoise.io/blog)                                               | Research based on internet-wide scanning and exploitation telemetry, useful for identifying active exploitation | https://www.greynoise.io/blog/rss.xml |
+| [VulnCheck Blog](https://vulncheck.com/blog)                                                  | Vulnerability intelligence focused on exploitation activity, CVEs and emerging vulnerability threats | https://vulncheck.com/feed/blog/atom.xml |
+| [Cisco Talos Intelligence Blog](https://blog.talosintelligence.com/)                           | Original threat research, malware analysis, active exploitation reports and vulnerability deep dives from Talos researchers | https://blog.talosintelligence.com/rss/ |
+| [Securelist](https://securelist.com/)                                                         | Deep malware, APT and threat research from Kaspersky GReAT and other security researchers | https://securelist.com/feed/ |
+| [Google Project Zero](https://googleprojectzero.blogspot.com/)                                | Vulnerability and exploit research from Google Project Zero, often covering high-impact zero-days | https://googleprojectzero.blogspot.com/feeds/posts/default |
+| [SANS Internet Storm Center - Handler Diary](https://isc.sans.edu/)                            | Short technical observations and analyses from SANS ISC handlers about current attacks, malware and suspicious activity | https://isc.sans.edu/rssfeed_full.xml |
